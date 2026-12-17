@@ -1,0 +1,19 @@
+$ python3 yc.py load-balancer network-load-balancer list --format text
++----------------------+-----------------+-------------+----------+----------------+------------------------+--------+
+|          ID          |      NAME       |  REGION ID  |   TYPE   | LISTENER COUNT | ATTACHED TARGET GROUPS | STATUS |
++----------------------+-----------------+-------------+----------+----------------+------------------------+--------+
+| enpi6liq1stpo4e52de3 | clopro-15-2-nlb | ru-central1 | EXTERNAL |              1 | enpo5hv0amgniu3af04u   | ACTIVE |
++----------------------+-----------------+-------------+----------+----------------+------------------------+--------+
+
+
+$ python3 verify.py status
+fhmeocg3e0lqr6dk4nki clopro-15-2-ejaq RUNNING_ACTUAL
+fhmf5qr58n1vu0pthsbb clopro-15-2-esud RUNNING_ACTUAL
+fhmuram7a5073tl33342 clopro-15-2-upax RUNNING_ACTUAL
+Network Load Balancer health: [{"subnet_id": "e9bhahbtdgucikijv69n", "address": "192.168.10.22", "status": "HEALTHY"}, {"subnet_id": "e9bhahbtdgucikijv69n", "address": "192.168.10.30", "status": "HEALTHY"}, {"subnet_id": "e9bhahbtdgucikijv69n", "address": "192.168.10.35", "status": "HEALTHY"}]
+
+$ python3 verify.py traffic
+URL: http://89.169.133.74/
+Requests: 30 HTTP 200: 30 Failures: 0
+Backend responses: {"clopro-15-2-upax": 13, "clopro-15-2-ejaq": 13, "clopro-15-2-esud": 4}
+All pages reference the bucket picture: True

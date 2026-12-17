@@ -1,0 +1,90 @@
+{
+  "instances": [
+    {
+      "id": "cl1uk5gng9qg914bbs1h",
+      "status": "RUNNING_ACTUAL",
+      "instance_id": "fhm3khbubnipto9l4511",
+      "fqdn": "clopro-15-2-osax.ru-central1.internal",
+      "name": "clopro-15-2-osax",
+      "zone_id": "ru-central1-a",
+      "network_interfaces": [
+        {
+          "index": "0",
+          "mac_address": "d0:0d:3a:45:7e:5d",
+          "subnet_id": "e9bhahbtdgucikijv69n",
+          "primary_v4_address": {
+            "address": "192.168.10.28",
+            "one_to_one_nat": {
+              "address": "89.169.129.32",
+              "ip_version": "IPV4"
+            }
+          }
+        }
+      ],
+      "status_changed_at": "2026-12-16T11:36:30.551Z"
+    },
+    {
+      "id": "cl1gg8bleuhm36ou7lro",
+      "status": "RUNNING_ACTUAL",
+      "instance_id": "fhmf5qr58n1vu0pthsbb",
+      "fqdn": "clopro-15-2-esud.ru-central1.internal",
+      "name": "clopro-15-2-esud",
+      "zone_id": "ru-central1-a",
+      "network_interfaces": [
+        {
+          "index": "0",
+          "mac_address": "d0:0d:f2:eb:65:45",
+          "subnet_id": "e9bhahbtdgucikijv69n",
+          "primary_v4_address": {
+            "address": "192.168.10.30",
+            "one_to_one_nat": {
+              "address": "89.169.131.146",
+              "ip_version": "IPV4"
+            }
+          }
+        }
+      ],
+      "status_changed_at": "2026-12-16T11:30:17.469Z"
+    },
+    {
+      "id": "cl11rbqp7b3bl5nksftt",
+      "status": "RUNNING_ACTUAL",
+      "instance_id": "fhmuram7a5073tl33342",
+      "fqdn": "clopro-15-2-upax.ru-central1.internal",
+      "name": "clopro-15-2-upax",
+      "zone_id": "ru-central1-a",
+      "network_interfaces": [
+        {
+          "index": "0",
+          "mac_address": "d0:0d:1e:da:ac:75",
+          "subnet_id": "e9bhahbtdgucikijv69n",
+          "primary_v4_address": {
+            "address": "192.168.10.35",
+            "one_to_one_nat": {
+              "address": "89.169.130.124",
+              "ip_version": "IPV4"
+            }
+          }
+        }
+      ],
+      "status_changed_at": "2026-12-16T11:30:07.308Z"
+    }
+  ],
+  "targets": [
+    {
+      "subnet_id": "e9bhahbtdgucikijv69n",
+      "address": "192.168.10.28",
+      "status": "HEALTHY"
+    },
+    {
+      "subnet_id": "e9bhahbtdgucikijv69n",
+      "address": "192.168.10.30",
+      "status": "HEALTHY"
+    },
+    {
+      "subnet_id": "e9bhahbtdgucikijv69n",
+      "address": "192.168.10.35",
+      "status": "HEALTHY"
+    }
+  ]
+}

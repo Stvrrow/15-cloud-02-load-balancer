@@ -1,0 +1,36 @@
+$ python3 yc.py compute instance-group list-instances cl1m31dl8v6j0tgljava --format text
++----------------------+------------------+----------------+---------------+------------------------+----------------+
+|     INSTANCE ID      |       NAME       |  EXTERNAL IP   |  INTERNAL IP  |         STATUS         | STATUS MESSAGE |
++----------------------+------------------+----------------+---------------+------------------------+----------------+
+| fhm3khbubnipto9l4511 | clopro-15-2-osax | 89.169.129.32  | 192.168.10.28 | RUNNING_ACTUAL [3m58s] |                |
+| fhmf5qr58n1vu0pthsbb | clopro-15-2-esud | 89.169.131.146 | 192.168.10.30 | RUNNING_ACTUAL [10m]   |                |
+| fhmuram7a5073tl33342 | clopro-15-2-upax | 89.169.130.124 | 192.168.10.35 | RUNNING_ACTUAL [10m]   |                |
++----------------------+------------------+----------------+---------------+------------------------+----------------+
+
+
+$ python3 verify.py status
+fhm3khbubnipto9l4511 clopro-15-2-osax RUNNING_ACTUAL
+fhmf5qr58n1vu0pthsbb clopro-15-2-esud RUNNING_ACTUAL
+fhmuram7a5073tl33342 clopro-15-2-upax RUNNING_ACTUAL
+Network Load Balancer health: [{"subnet_id": "e9bhahbtdgucikijv69n", "address": "192.168.10.28", "status": "HEALTHY"}, {"subnet_id": "e9bhahbtdgucikijv69n", "address": "192.168.10.30", "status": "HEALTHY"}, {"subnet_id": "e9bhahbtdgucikijv69n", "address": "192.168.10.35", "status": "HEALTHY"}]
+
+$ env HTTP_INTERFACE=wlp13s0 python3 verify.py traffic
+URL: http://89.169.133.74/
+Client interface: wlp13s0
+Requests: 30 HTTP 200: 30 Failures: 0
+Backend responses: {"clopro-15-2-esud": 10, "clopro-15-2-osax": 10, "clopro-15-2-upax": 10}
+All pages reference the bucket picture: True
+
+$ python3 tf.py plan -detailed-exitcode -no-color
+yandex_vpc_network.main: Refreshing state... [id=enpm6msltdkqpsm3kn02]
+yandex_storage_bucket.picture: Refreshing state... [id=strelnikovam-20261216-15-2-520slok]
+yandex_vpc_subnet.public: Refreshing state... [id=e9bhahbtdgucikijv69n]
+yandex_vpc_security_group.web: Refreshing state... [id=enpidffvbig4nkqrce8j]
+yandex_storage_object.picture: Refreshing state... [id=koala.png]
+yandex_compute_instance_group.lamp: Refreshing state... [id=cl1m31dl8v6j0tgljava]
+yandex_lb_network_load_balancer.web: Refreshing state... [id=enpi6liq1stpo4e52de3]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

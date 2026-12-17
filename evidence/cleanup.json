@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-16T11:45:04.677008+00:00",
+  "cloud_id": "b1guohstegncqg2mha33",
+  "folder_id": "b1g97l54gs7uc520slok",
+  "terraform_destroyed_resources": 7,
+  "remaining": {
+    "instances": 0,
+    "disks": 0,
+    "addresses": 0,
+    "instance_groups": 0,
+    "network_load_balancers": 0,
+    "target_groups": 0,
+    "buckets": 0,
+    "snapshots": 0,
+    "images": 0,
+    "filesystems": 0,
+    "gateways": 0,
+    "dns_zones": 0,
+    "homework_networks": 0,
+    "homework_subnets": 0,
+    "homework_security_groups": 0,
+    "terraform_state_resources": 0
+  }
+}

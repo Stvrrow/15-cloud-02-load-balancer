@@ -1,0 +1,12 @@
+$ terraform validate -no-color
+Success! The configuration is valid.
+
+
+$ python3 verify.py storage
+Anonymous GET: https://storage.yandexcloud.net/strelnikovam-20261216-15-2-520slok/koala.png
+HTTP/2 200 
+content-type: image/png
+content-length: 432876
+Local SHA256:      2b6b098fdf130812272c010e11006ec03e1eb4682b4ce02cd33f0b4aeecf2255
+Downloaded SHA256: 2b6b098fdf130812272c010e11006ec03e1eb4682b4ce02cd33f0b4aeecf2255
+Image unchanged: True

@@ -1,0 +1,242 @@
+[
+  {
+    "time": 1797421050.0755692,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.021,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421050.096263,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.02,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421050.1168158,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-upax",
+    "elapsed": 0.02,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421050.1396604,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.022,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421050.16072,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.021,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421050.1829517,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.022,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.1943793,
+    "http": "000",
+    "curl_exit": 28,
+    "backend": null,
+    "elapsed": 3.011,
+    "picture_link_present": false
+  },
+  {
+    "time": 1797421053.2186131,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.024,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.2434664,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.024,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.3851955,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.141,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.4096925,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.024,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.433698,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.024,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.456088,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.022,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.592232,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.136,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.6150074,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.022,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.6379228,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-upax",
+    "elapsed": 0.023,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.6611679,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.023,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.801688,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.14,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.823066,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.021,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.8450751,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.022,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421053.9881725,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-upax",
+    "elapsed": 0.143,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421054.010534,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-upax",
+    "elapsed": 0.022,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421054.0310552,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.02,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421054.0549479,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.024,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421054.1948392,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-esud",
+    "elapsed": 0.139,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421054.2183807,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-osax",
+    "elapsed": 0.023,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421054.2425563,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-upax",
+    "elapsed": 0.024,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421054.2631958,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-upax",
+    "elapsed": 0.02,
+    "picture_link_present": true
+  },
+  {
+    "time": 1797421057.2740605,
+    "http": "000",
+    "curl_exit": 28,
+    "backend": null,
+    "elapsed": 3.01,
+    "picture_link_present": false
+  },
+  {
+    "time": 1797421057.3023288,
+    "http": "200",
+    "curl_exit": 0,
+    "backend": "clopro-15-2-upax",
+    "elapsed": 0.028,
+    "picture_link_present": true
+  }
+]

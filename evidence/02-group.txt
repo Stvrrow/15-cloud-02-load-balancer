@@ -1,0 +1,32 @@
+$ python3 yc.py compute instance-group list-instances cl1m31dl8v6j0tgljava --format text
++----------------------+------------------+----------------+---------------+------------------------+----------------+
+|     INSTANCE ID      |       NAME       |  EXTERNAL IP   |  INTERNAL IP  |         STATUS         | STATUS MESSAGE |
++----------------------+------------------+----------------+---------------+------------------------+----------------+
+| fhmeocg3e0lqr6dk4nki | clopro-15-2-ejaq | 89.169.135.81  | 192.168.10.22 | RUNNING_ACTUAL [1m17s] |                |
+| fhmf5qr58n1vu0pthsbb | clopro-15-2-esud | 89.169.131.146 | 192.168.10.30 | RUNNING_ACTUAL [1m16s] |                |
+| fhmuram7a5073tl33342 | clopro-15-2-upax | 89.169.130.124 | 192.168.10.35 | RUNNING_ACTUAL [1m26s] |                |
++----------------------+------------------+----------------+---------------+------------------------+----------------+
+
+
+$ python3 verify.py lamp
+VM: fhmeocg3e0lqr6dk4nki 89.169.135.81
+clopro-15-2-ejaq
+active
+active
+PHP 7.2.24-0ubuntu0.18.04.2 (cli) (built: Jan 13 2020 18:39:59) ( NTS )
+mysql  Ver 14.14 Distrib 5.7.28, for Linux (x86_64) using  EditLine wrapper
+OK
+VM: fhmf5qr58n1vu0pthsbb 89.169.131.146
+clopro-15-2-esud
+active
+active
+PHP 7.2.24-0ubuntu0.18.04.2 (cli) (built: Jan 13 2020 18:39:59) ( NTS )
+mysql  Ver 14.14 Distrib 5.7.28, for Linux (x86_64) using  EditLine wrapper
+OK
+VM: fhmuram7a5073tl33342 89.169.130.124
+clopro-15-2-upax
+active
+active
+PHP 7.2.24-0ubuntu0.18.04.2 (cli) (built: Jan 13 2020 18:39:59) ( NTS )
+mysql  Ver 14.14 Distrib 5.7.28, for Linux (x86_64) using  EditLine wrapper
+OK

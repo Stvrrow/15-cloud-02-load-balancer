@@ -1,0 +1,18 @@
+{
+  "url": "http://89.169.133.74/",
+  "default_route_interface": "tun0",
+  "direct_interface": "wlp13s0",
+  "connect_timeout_seconds": 3,
+  "results": {
+    "default": {
+      "requests": 30,
+      "http_200": 28,
+      "failures": 2
+    },
+    "direct": {
+      "requests": 30,
+      "http_200": 30,
+      "failures": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+yandex_vpc_network.main: Refreshing state... [id=enpm6msltdkqpsm3kn02]
+yandex_storage_bucket.picture: Refreshing state... [id=strelnikovam-20261216-15-2-520slok]
+yandex_vpc_subnet.public: Refreshing state... [id=e9bhahbtdgucikijv69n]
+yandex_vpc_security_group.web: Refreshing state... [id=enpidffvbig4nkqrce8j]
+yandex_storage_object.picture: Refreshing state... [id=koala.png]
+yandex_compute_instance_group.lamp: Refreshing state... [id=cl1m31dl8v6j0tgljava]
+yandex_lb_network_load_balancer.web: Refreshing state... [id=enpi6liq1stpo4e52de3]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

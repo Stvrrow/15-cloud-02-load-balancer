@@ -1,0 +1,23 @@
+$ python3 failover.py
+Initial instance IDs: fhmeocg3e0lqr6dk4nki, fhmf5qr58n1vu0pthsbb, fhmuram7a5073tl33342
+Deleted instance: fhmeocg3e0lqr6dk4nki clopro-15-2-ejaq
+$ yc compute instance-group delete-instances cl1m31dl8v6j0tgljava --instance-ids fhmeocg3e0lqr6dk4nki --create-another --async
+Deletion operation: cl181k95cdetm0on94ls
+Group: fhmeocg3e0lqr6dk4nki RUNNING_ACTUAL; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: fhmeocg3e0lqr6dk4nki CLOSING_TRAFFIC; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: fhmeocg3e0lqr6dk4nki STOPPING_INSTANCE; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: fhmeocg3e0lqr6dk4nki DELETING_INSTANCE; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: fhmeocg3e0lqr6dk4nki DELETED; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: - CREATING_INSTANCE; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: fhm3khbubnipto9l4511 CREATING_INSTANCE; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: fhm3khbubnipto9l4511 AWAITING_STARTUP_DURATION; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: fhm3khbubnipto9l4511 CHECKING_HEALTH; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+Group: fhm3khbubnipto9l4511 RUNNING_ACTUAL; fhmf5qr58n1vu0pthsbb RUNNING_ACTUAL; fhmuram7a5073tl33342 RUNNING_ACTUAL
+URL: http://89.169.133.74/
+Requests: 30 HTTP 200: 30 Failures: 0
+Backend responses: {"clopro-15-2-osax": 8, "clopro-15-2-esud": 9, "clopro-15-2-upax": 13}
+All pages reference the bucket picture: True
+Monitoring: 329 requests; 317 HTTP 200; 12 failures
+Replacement instance: fhm3khbubnipto9l4511
+Recovery time: 208.1 seconds
+PASS: fixed size restored to 3; all 3 targets HEALTHY; page and picture links verified.
